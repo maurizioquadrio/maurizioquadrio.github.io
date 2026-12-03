@@ -4,6 +4,9 @@ title: Invited talks
 permalink: /seminars/
 ---
 
+- High-fidelity simulations of respiratory flows: from computational methods to large-scale applications  
+*Invited seminar*, Royal Technical University Stockholm (S), Dec 3 2027  
+
 - Turbulent channel flow DNS: Looking beyond the periodic box  
 *Invited lecture*, "RV60: From Earth to Hearth", Gran Sasso Science Institute, L'Aquila (I), Oct 15-16, 2026
 
